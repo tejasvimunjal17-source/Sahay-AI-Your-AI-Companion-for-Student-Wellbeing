@@ -74,6 +74,9 @@ NAV_GROUPS: list[tuple[str, list[tuple[str, str]]]] = [
         ("Government Services", "government_services"),
         ("Human Help", "human_help"),
     ]),
+    ("Discover", [
+        ("Explore", "explore"),
+    ]),
     ("Account", [
         ("Reports", "reports"),
         ("Profile", "profile"),
@@ -383,6 +386,7 @@ def _icon_for(page_key: str) -> str:
         "wellness_dashboard": "📊",
         "resources": "📚",
         "human_help": "🤝",
+        "explore": "🔍",
         "government_services": "🇮🇳",
         "conversations": "🗂️",
         "mood_history": "📈",
