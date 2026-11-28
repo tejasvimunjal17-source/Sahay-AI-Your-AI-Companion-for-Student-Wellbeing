@@ -639,7 +639,7 @@ def _closing_cta() -> None:
 def _footer() -> None:
     st.markdown(
         "<div class='sahay-landing-footer'>"
-        "Sahay AI · Student wellness companion · Edunet Foundation × IBM SkillsBuild internship project"
+        "Sahay AI · Student wellness companion"
         "</div>",
         unsafe_allow_html=True,
     )
