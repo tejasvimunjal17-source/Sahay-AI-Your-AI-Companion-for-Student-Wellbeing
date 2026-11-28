@@ -36,7 +36,7 @@ from components.chatbot_launcher import render_chatbot_launcher
 from pages import (
     overview, companion, mood_checkin, relaxation, wellness_dashboard,
     resources, human_help, government_services, conversations,
-    mood_history, reports, profile, privacy, settings,
+    mood_history, reports, profile, privacy, settings, explore,
 )
 
 logger = get_logger(__name__)
@@ -69,6 +69,7 @@ PAGE_TITLES = {
     "profile": "Profile",
     "privacy": "Privacy",
     "settings": "Settings",
+    "explore": "Explore",
 }
 
 PAGE_RENDERERS = {
@@ -86,6 +87,7 @@ PAGE_RENDERERS = {
     "profile": profile.render,
     "privacy": privacy.render,
     "settings": settings.render,
+    "explore": explore.render,
 }
 
 assert set(PAGE_RENDERERS.keys()) == set(ALL_PAGE_KEYS), (
