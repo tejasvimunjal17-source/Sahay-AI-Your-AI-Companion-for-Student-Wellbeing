@@ -300,6 +300,8 @@ These details come from the source code and are not covered by the pipeline summ
 
 ## System Architecture
 
+![Image Alt](https://github.com/tejasvimunjal17-source/LearnMate/blob/main/utils/file_00000000385482118c578ff908f5417c.png)
+
 ```mermaid
 flowchart TD
     S([Student]) --> APP["Streamlit application<br/>streamlit_app.py<br/>auth gate · admin gate · custom page router"]
