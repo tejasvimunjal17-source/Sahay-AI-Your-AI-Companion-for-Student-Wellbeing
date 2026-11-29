@@ -19,6 +19,8 @@ Sahay AI is a Streamlit web application that combines a conversational AI compan
 
 Built for the Edunet Foundation × IBM SkillsBuild "AI for Non-Technical Students" internship, problem statement: *Mental Health Companion Chatbot*.
 
+![Image Alt](https://github.com/tejasvimunjal17-source/LearnMate/blob/main/utils/file_000000005930821195115066d5f57910.png)!
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" style="max-width: 100%; display: inline-block;" data-target="animated-image.originalImage">
 
 Live At: https://sahay-ai-ai-companion-for-student-wellbeing.streamlit.app/ 
